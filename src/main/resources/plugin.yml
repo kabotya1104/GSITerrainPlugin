@@ -1,0 +1,17 @@
+name: GSITerrainPlugin
+version: '1.0.0'
+main: com.example.gsiterrain.GSITerrainPlugin
+description: Minecraft terrain generation using GSI elevation tiles
+api-version: '1.21'
+
+commands:
+  gsi:
+    description: GSI Terrain Plugin main command
+    usage: /gsi <gui|generate|preview|cancel|reload|info>
+    permission: gsi.admin
+    aliases: [gsiterrain]
+
+permissions:
+  gsi.admin:
+    description: Access all GSI commands (OP only)
+    default: op

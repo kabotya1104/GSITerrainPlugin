@@ -1,0 +1,16 @@
+target/
+*.jar
+*.class
+.DS_Store
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+bin/
+plugins/
+world/
+*.log
+node_modules/
+.env
+.vscode/

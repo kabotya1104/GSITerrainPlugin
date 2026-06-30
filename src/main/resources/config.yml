@@ -1,0 +1,56 @@
+# GSI Terrain Plugin Configuration
+
+# Generation Settings
+generation:
+  # Default generation range (chunks)
+  default-width: 16
+  default-length: 16
+  
+  # Zoom level for elevation tiles (15 = ~8m accuracy)
+  zoom-level: 15
+  
+  # Height scale (1.0 = 1:1 with real world)
+  height-scale: 1.0
+  
+  # Sea level reference (Y coordinate)
+  sea-level: 64
+  
+  # Auto-save interval (chunks processed before save)
+  auto-save-interval: 10
+  
+  # Use FAWE if available
+  use-fawe: true
+  
+  # Enable tile caching
+  enable-cache: true
+  
+  # Maximum cached tiles
+  max-cache-size: 20
+
+# Performance
+performance:
+  # Target TPS (auto-throttle when below this)
+  target-tps: 18.0
+  
+  # Check TPS every N ticks
+  tps-check-interval: 20
+  
+  # Blocks per tick (adjust for performance)
+  blocks-per-tick: 10000
+
+# Storage
+storage:
+  # Save file location
+  save-dir: plugins/GSITerrainPlugin/saves
+  
+  # Tile cache directory
+  cache-dir: plugins/GSITerrainPlugin/cache
+
+# Messages
+messages:
+  prefix: "§6[GSI]§r"
+  reload-success: "Configuration reloaded!"
+  no-permission: "You don't have permission to use this command."
+  generation-started: "Generation started! Check progress with /gsi info"
+  generation-cancelled: "Generation cancelled."
+  generation-completed: "Generation completed!"
